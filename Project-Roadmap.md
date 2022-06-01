@@ -1,5 +1,3 @@
-## Project Roadmap
-
 This project will seek to further develop and test GeneLab's Microarray Data Processing Pipeline.
 
 Additionally, creating a V&V program for validating and verifying Microarray processed data.
