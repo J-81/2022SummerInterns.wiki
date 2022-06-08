@@ -15,9 +15,9 @@ Timeline:
     2. Deliverables
         1. YSP contracts
         1. Questions about material reviewed
-          - astrobiomike R tutorial
-          - software carpentry python tutorial
-          - Microarray Processing (Purdue.edu example) major steps
+            - astrobiomike R tutorial
+            - software carpentry python tutorial
+            - Microarray Processing (Purdue.edu example) major steps
         1. Annotated Bibliography for reviewed articles
             - [What is an annotated bibliography?](https://www.youtube.com/watch?v=R0Hsnx0l1q4)
 
