@@ -1,3 +1,5 @@
+*Deliverables sent to Jonathan by Tuesday 5 pm*
+
 This project will seek to further develop and test GeneLab's Microarray Data Processing Pipeline.
 
 Additionally, creating a V&V program for validating and verifying Microarray processed data.
