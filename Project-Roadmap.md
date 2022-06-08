@@ -13,6 +13,7 @@ Timeline:
               - What major steps are performed?
               - What tools/libraries exist for Microarray processing?
     2. Deliverables
+        1. YSP contracts
         1. Questions about material reviewed
         1. Annotated Bibliography for reviewed articles
             - [What is an annotated bibliography?](https://www.youtube.com/watch?v=R0Hsnx0l1q4)
