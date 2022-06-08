@@ -1,4 +1,4 @@
-*Deliverables sent to Jonathan by Tuesday 5 pm*
+**Deliverables sent to Jonathan by Tuesday 5 pm**
 
 This project will seek to further develop and test GeneLab's Microarray Data Processing Pipeline.
 
