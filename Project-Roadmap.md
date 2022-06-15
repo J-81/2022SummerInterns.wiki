@@ -45,7 +45,7 @@ Timeline:
 
 1.  Week 4 (6/27 - 7/1): Documenting A Pipeline in Markdown / V&V in Python
     1. Tasks
-        1. Begin GitHub Repository documenting all pipeline steps including input and output data and all options used (see https://github.com/nasa/GeneLab_Data_Processing/blob/master/RNAseq/Pipeline_GL-DPPD-7101_Versions/GL-DPPD-7101-C.md for an example)
+        1. Begin GitHub Repository documenting all pipeline steps including input and output data and all options used (see https://github.com/nasa/GeneLab_Data_Processing/blob/master/RNAseq/Pipeline_GL-DPPD-7101_Versions/GL-DPPD-7101-E.md for an example)
         1. Implement raw data V&V functions
 
     1.  Deliverables
