@@ -30,7 +30,7 @@ Timeline:
             - Platform: Affymetrix 1 Channel, at least 2 organisms, ideally 3
             - Platform: Agilent 1 Channel, least 2 organisms, ideally 3
     2. Deliverables
-        1. Collaboration invite to your internship Github repo
+        1. Start a internship Github repo and send Jonathan the link
         1. Installed Software Demonstration
         1. List of Datasets
 
